@@ -1,0 +1,5 @@
+# OpoInstall Unity 插件 ProGuard 配置
+# C# 通过 AndroidJavaClass 以反射方式调用，需要保留类名与方法名
+-keep class com.opoinstall.unity.** { *; }
+-keep class com.opoinstall.** { *; }
+-dontwarn com.opoinstall.**
