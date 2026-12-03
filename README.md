@@ -2,13 +2,6 @@
 
 版本：**v1.0.0**
 
-方便 Unity 项目集成 OpoInstall，实现携带参数安装、一键拉起、渠道统计、效果点上报等功能。
-
-- Android 原生 SDK：`OpoInstall_v2.1.0.jar`
-- iOS 原生 SDK：`libOpoInstallSDK.a`
-- 插件不包含 IDFA、ATT 等广告归因能力，正常初始化即可
-- 新版本原生 SDK 不再读取 imei、mac 地址、oaid、gaid、serialNumber 等设备信息
-
 ## 目录结构
 
 ```
@@ -253,8 +246,6 @@ opoinstall.ClipBoardEnabled(false);
 
 opoinstall.Init();
 ```
-
-> 新版本 SDK 仅支持 `androidId` 与 `simulatorDisabled` 配置，`adEnabled/oaid/gaid/imei/macAddress/serialNumber` 等旧配置已移除。
 
 ## 导出安装包并上传
 
